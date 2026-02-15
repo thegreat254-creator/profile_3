@@ -85,15 +85,22 @@ Built a responsive portfolio site in a Git-based team workflow environment with 
 
 ---
 
-## 📊 GitHub Stats  <img src="https://media.giphy.com/media/l0MYt5jPR6QX5pnqM/giphy.gif" width="24">
+## 📊 GitHub Stats
 
-<p align="left">
-  <img src="https://github-readme-stats.vercel.app/api?username=anyangumajimbo&show_icons=true" />
+<p align="center">
+  <img
+    src="https://github-readme-stats.vercel.app/api?username=anyangumajimbo&show_icons=true&hide_title=true&cache_seconds=86400"
+    alt="GitHub stats"
+  />
 </p>
 
-<p align="left">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=anyangumajimbo&layout=compact" />
+<p align="center">
+  <img
+    src="https://github-readme-stats.vercel.app/api/top-langs/?username=anyangumajimbo&layout=compact&cache_seconds=86400"
+    alt="Top languages"
+  />
 </p>
+
 
 ---
 
